@@ -6,7 +6,6 @@
 ### 🚀 About Me  
 - 💻 Passionate about building clean & modern UI  
 - 🎨 Love turning ideas into beautiful responsive websites  
-- 📚 Currently learning **JavaScript (ES6)**  
 - 🌱 Always improving and exploring new technologies  
 - 📩 Contact me: **anooshasakhaei83@gmail.com**
 
