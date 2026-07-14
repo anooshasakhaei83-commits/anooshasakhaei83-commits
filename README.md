@@ -1,44 +1,65 @@
-<h1 align="center">Hi, I'm Anoosha 👋</h1>
-<h3 align="center">Junior Front-End Developer</h3>
+# <h1 align="center">Hi, I'm Anoosha 👋</h1>
+
+<h3 align="center">Front-End Developer • React & Next.js Learner</h3>
 
 ---
 
-### 🚀 About Me  
-- 💻 Passionate about building clean & modern UI  
-- 🎨 Love turning ideas into beautiful responsive websites  
-- 🌱 Always improving and exploring new technologies  
-- 📩 Contact me: **anooshasakhaei83@gmail.com**
+## 🚀 About Me
+
+I'm a front-end developer passionate about building modern, responsive, and user-friendly web applications.
+
+Currently, I'm focusing on **React**, **Next.js**, and **TypeScript**, while continuously improving my problem-solving skills and writing clean, maintainable code.
+
+I enjoy turning ideas into real products and I'm always eager to learn new technologies and best practices.
+
+📩 **Email:** [anooshasakhaei83@gmail.com](mailto:anooshasakhaei83@gmail.com)
 
 ---
 
-### 🛠 Skills  
-- **HTML5 / CSS3**  
-- **Responsive Design**  
-- **Git & GitHub**  
-- **UI/UX Basics**  
-- **Basic animations & transitions**
+## 🛠 Tech Stack
+
+* HTML5
+* CSS3
+* JavaScript (ES6+)
+* React
+* Next.js
+* Tailwind CSS
+* Git & GitHub
 
 ---
 
-### 🌐 My Portfolio  
-🔗 **Personal Website:**  
-https://anooshasakhaei83-commits.github.io/personal-web/
+## 📚 Currently Learning
+
+* TypeScript
+* Front-End Architecture
+* REST APIs
+* Authentication & Authorization
+* Full-Stack Development with Node.js
 
 ---
 
-### 📂 Featured Projects  
-- 🍽 **Menu Website**  
-  https://anooshasakhaei83-commits.github.io/menu-project/
+## 🚧 Featured Projects
 
-- 👓 **Glasses Store Website**  
-  https://anooshasakhaei83-commits.github.io/glasses-store-project/
+I'm currently building projects focused on real-world frontend development.
 
----
+Upcoming featured projects:
 
-### 🌟 Fun Fact  
-I believe every website should feel *alive* — beautiful, smooth, and full of personality ✨
+* 💰 Finance Dashboard
+* 🌐 Personal Portfolio (Next.js)
+* 📦 More React & Next.js projects coming soon...
 
 ---
 
-### 💬 Let's Connect  
-If you're looking for a junior front-end developer who learns fast and works with passion — I'm available!
+## 🎯 Goals
+
+* Build production-ready web applications
+* Contribute to real-world projects
+* Grow into a Full-Stack Developer
+
+---
+
+## 📫 Connect with Me
+
+I'm always happy to connect with other developers and collaborate on interesting projects.
+
+Thanks for visiting my profile! ⭐
